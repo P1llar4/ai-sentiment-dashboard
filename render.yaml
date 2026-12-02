@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: ai-sentiment-dashboard
+    runtime: docker
+    healthCheckPath: /api/health
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: OPENAI_MODEL
+        value: gpt-4o-mini
